@@ -1,0 +1,11 @@
+{
+  "data_path": "data/ecommerce_customers.csv",
+  "output_dir": "reports",
+  "n_clusters_min": 2,
+  "n_clusters_max": 6,
+  "sample_size": 5000,
+  "random_state": 42,
+  "max_iter": 300,
+  "n_init": 10,
+  "record_target": 20000
+}

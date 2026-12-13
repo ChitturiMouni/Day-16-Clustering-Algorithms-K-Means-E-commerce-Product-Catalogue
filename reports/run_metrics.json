@@ -1,0 +1,13 @@
+{
+  "records_processed": 20000,
+  "optimal_k": 4,
+  "silhouette_scores": {
+    "2": 0.51291,
+    "3": 0.48425,
+    "4": 0.5149,
+    "5": 0.46338,
+    "6": 0.39621
+  },
+  "elapsed_seconds": 11.115,
+  "output_dir": "reports"
+}
